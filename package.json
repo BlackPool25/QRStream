@@ -18,7 +18,7 @@
     "perf:e2e": "npx playwright test tests/e2e/perf.spec.ts"
   },
   "dependencies": {
-    "@preact/signals": "^2.10.1",
+    "@preact/signals": "^2.11.0",
     "@ribpay/qr-code-generator": "^1.0.6",
     "pako": "^3.0.1",
     "preact": "^10.29.7",
