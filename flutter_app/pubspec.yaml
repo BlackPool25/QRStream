@@ -57,7 +57,7 @@ dependencies:
   url_launcher: ^6.3.2
   # Explicit CAMERA permission request before the camera plugin starts (the
   # plugin's own request happens inside initialize(), after availableCameras()).
-  permission_handler: ^12.0.0
+  permission_handler: ^13.0.1
   # Linux save dialog.
   file_selector: ^1.1.0
   # Keep the broadcast screen awake.
