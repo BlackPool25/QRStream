@@ -52,7 +52,7 @@ dependencies:
   # The artifact is the bundled-model variant (in-APK, in-process, no Play
   # Services at runtime); the R8 keep rules that make its reflectively loaded
   # classes survive the release build live in android/app/proguard-rules.pro.
-  google_mlkit_barcode_scanning: ^0.15.0
+  google_mlkit_barcode_scanning: ^0.16.1
   # Open saved files with the default viewer.
   url_launcher: ^6.3.2
   # Explicit CAMERA permission request before the camera plugin starts (the
