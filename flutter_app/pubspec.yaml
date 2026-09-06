@@ -42,7 +42,7 @@ dependencies:
   # Native RaptorQ codec bridge (must match rust crate + codegen CLI at 2.12.0).
   flutter_rust_bridge: 2.12.0
   # Camera capture (Android); Linux is send-only, so the plugin is Android-only at runtime.
-  camera: ^0.12.0
+  camera: ^0.12.1
   # Force the Camera2 (camera_android) implementation: camera_android_camerax's
   # startImageStream has known stream-stopping/OOM bugs; Camera2 is the
   # battle-tested image-streaming path.
