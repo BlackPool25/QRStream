@@ -61,7 +61,7 @@ dependencies:
   # Linux save dialog.
   file_selector: ^1.1.0
   # Keep the broadcast screen awake.
-  wakelock_plus: ^1.7.0
+  wakelock_plus: ^1.8.0
   # MIME type from extension.
   mime: ^2.0.0
   # SHA-256 (pure Dart, mirrors crypto dep in core).
